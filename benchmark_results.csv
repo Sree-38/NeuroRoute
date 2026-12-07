@@ -1,0 +1,7 @@
+Model,Complexity,Tokens,Generation Time,Tokens/Second,Total Time
+gemma3:1b,Low,945,55.41,17.05,58.78
+gemma3:1b,Medium,806,70.8,11.38,71.5
+gemma3:1b,High,1309,110.38,11.86,111.3
+qwen3:1.7b,Low,843,77.8,10.84,82.98
+qwen3:1.7b,Medium,1017,90.05,11.29,90.62
+qwen3:1.7b,High,1631,169.77,9.61,170.45

@@ -1,0 +1,7 @@
+Model,Complexity,Relevance,Factual_Correctness,Completeness,Clarity,Overall_Score
+gemma3:1b,Low,5,4,5,5,4
+qwen3:1.7b,Low,4,5,5,5,5
+gemma3:1b,Medium,4,5,4,5,5
+qwen3:1.7b,Medium,5,5,4,4,5
+gemma3:1b,High,5,4,4,4,5
+qwen3:1.7b,High,4,5,4,4,5

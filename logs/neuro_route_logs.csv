@@ -1,0 +1,17 @@
+timestamp,question,complexity,score,selected_model,actual_model,fallback_used,response_time,verification_status
+2026-12-05 17:24:32,what is python?,low,0,gemma3:1b,gemma3:1b,False,44.39,Passed
+2026-12-05 17:28:40,what is python?,low,0,invalid-model:test,qwen3:1.7b,True,66.51,Passed
+2026-12-05 17:43:12,"what is python?
+
+",low,0,gemma3:1b,gemma3:1b,False,65.18,Passed
+2026-12-05 17:49:06,"Compare decision trees and random forests, analyse their limitations and recommend the best algorithm for a large dataset.
+",high,10,qwen3:1.7b,qwen3:1.7b,False,217.09,Passed
+2026-12-05 18:04:28,what is python?,low,0,gemma3:1b,gemma3:1b,False,66.62,Passed
+2026-12-05 18:22:52,"what is python
+",low,0,gemma3:1b,gemma3:1b,False,54.29,Passed
+2026-12-05 18:41:04,what is self attention mechanism?,low,0,gemma3:1b,gemma3:1b,False,62.37,Passed
+2026-12-05 18:50:16,"Compare decision trees and random forests, analyse their limitations and recommend the best algorithm for a large dataset.",high,10,qwen3:1.7b,qwen3:1.7b,False,118.45,Passed
+2026-12-05 19:46:47,"Compare decision trees and random forests, analyse their limitations and recommend the best algorithm for a large dataset.",high,10,qwen3:1.7b,qwen3:1.7b,False,157.88,Passed
+2026-12-05 20:09:51,"Compare decision trees and random forests, analyse their limitations and recommend the best algorithm for a large dataset.",high,10,qwen3:1.7b,qwen3:1.7b,False,109.46,Passed
+2026-12-05 23:12:37,What is python,low,0,gemma3:1b,gemma3:1b,False,61.73,Passed
+2026-12-07 21:39:33,what is python?,low,0,gemma3:1b,gemma3:1b,False,57.88,Passed
