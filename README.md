@@ -1,10 +1,10 @@
-# 🧠 NeuroRoute: Self-Optimizing AI Inference Architecture
+#  NeuroRoute: Self-Optimizing AI Inference Architecture
 
 **An Adaptive Local LLM Routing System**
 
 NeuroRoute is an intelligent local AI inference system that dynamically selects a language model based on the complexity of a user's question. Instead of sending every query to the same model, NeuroRoute analyses the input and routes it to an appropriate model to balance response quality and computational efficiency.
 
-## 🚀 Problem Statement
+##  Problem Statement
 
 Traditional AI applications often use a fixed model architecture:
 
@@ -14,7 +14,7 @@ However, different questions require different levels of computational effort. S
 
 NeuroRoute addresses this challenge through complexity-aware model routing, fallback handling, response validation, and performance monitoring.
 
-## 💡 Solution Overview
+##  Solution Overview
 
 NeuroRoute evaluates each question using a rule-based complexity detection mechanism and assigns it to one of three levels:
 
@@ -24,7 +24,7 @@ NeuroRoute evaluates each question using a rule-based complexity detection mecha
 
 Based on the complexity level, the system selects a local language model.
 
-## ⚙️ Key Features
+##  Key Features
 
 - **Adaptive Model Routing:** Selects a language model according to input complexity.
 - **Local LLM Inference:** Runs models locally through Ollama.
@@ -35,7 +35,7 @@ Based on the complexity level, the system selects a local language model.
 - **Performance Dashboard:** Displays model usage, complexity distribution, response times, and fallback activations.
 - **Model Benchmarking:** Compares model generation time, token speed, and manually evaluated answer quality.
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```text
              User Input
@@ -82,7 +82,7 @@ Based on the complexity level, the system selects a local language model.
                   Streamlit Dashboard
 ```
 
-## 🧰 Technology Stack
+##  Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -95,7 +95,7 @@ Based on the complexity level, the system selects a local language model.
 | Performance Storage | CSV |
 | Benchmarking | Python, Ollama, Pandas |
 
-## 🔀 Model Routing Strategy
+##  Model Routing Strategy
 
 | Complexity | Selected Model | Fallback Model |
 |---|---|---|
@@ -110,7 +110,7 @@ The complexity score is calculated using:
 
 The resulting score determines whether the question is classified as low, medium, or high complexity.
 
-## 📊 Benchmark Results
+##  Benchmark Results
 
 Both models were evaluated using three questions representing low, medium, and high complexity.
 
@@ -145,7 +145,7 @@ The recorded average overall scores were:
 
 *Note: The quality evaluation is a small, manually scored sample and should not be interpreted as a statistically conclusive comparison.*
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 NeuroRoute/
@@ -173,7 +173,7 @@ NeuroRoute/
 └── README.md
 ```
 
-## 💻 Installation and Setup
+##  Installation and Setup
 
 ### Prerequisites
 
@@ -226,7 +226,7 @@ The application will open in your browser, usually at:
 
 `http://localhost:8501`
 
-## 📈 Dashboard and Monitoring
+##  Dashboard and Monitoring
 
 The Streamlit dashboard provides:
 
@@ -240,7 +240,7 @@ The Streamlit dashboard provides:
 - Average response time comparisons.
 - Benchmark performance and quality evaluation charts.
 
-## 🔬 Benchmarking
+##  Benchmarking
 
 To execute the model benchmark:
 
@@ -258,7 +258,7 @@ It records:
 
 Results are saved in `benchmark_results.csv`, while generated answers are stored in `benchmark_answers.txt`.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 The current prototype focuses on complexity-based local LLM routing. Potential future enhancements include:
 
@@ -270,15 +270,15 @@ The current prototype focuses on complexity-based local LLM routing. Potential f
 - Adaptive reasoning and stopping mechanisms.
 - More advanced routing strategies based on model performance.
 
-## 🎯 Project Impact
+##  Project Impact
 
 NeuroRoute demonstrates how AI inference can become more adaptive by selecting computational pathways according to input complexity rather than relying on a fixed model for every query.
 
 It provides a foundation for building more efficient, modular, and resource-aware AI inference systems.
 
-## 👩‍💻 Author
+##  Author
 
-**Sree**
+**Sree Suseela D**
 
 Project: NeuroRoute – Self-Optimizing AI Inference Architecture
 
