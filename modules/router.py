@@ -1,10 +1,49 @@
 
 import time
+import re
 
 from modules.complexity import calculate_complexity
 from modules.model_handler import generate_response
 from modules.verification import verify_response
 from modules.logger import log_request
+from modules.tools import calculate_expression
+
+
+def extract_math_expression(question):
+    """
+    Identifies simple mathematical questions
+    and extracts the mathematical expression.
+    """
+
+    expression = question.lower().strip()
+
+    # Remove common question phrases
+    prefixes = [
+        "please calculate ",
+        "calculate ",
+        "compute ",
+        "solve ",
+        "what is ",
+        "what's "
+    ]
+
+    for prefix in prefixes:
+        if expression.startswith(prefix):
+            expression = expression[len(prefix):]
+            break
+
+    # Remove trailing punctuation
+    expression = expression.rstrip(" ?=")
+
+    # Accept only mathematical expressions
+    if not re.fullmatch(r"[0-9\s().+\-*/%]+", expression):
+        return None
+
+    # Must contain at least one mathematical operator
+    if not re.search(r"[+\-*/%]", expression):
+        return None
+
+    return expression
 
 
 def select_model(question):
@@ -26,6 +65,59 @@ def process_question(question):
 
     start_time = time.time()
 
+    complexity, score = calculate_complexity(question)
+
+    # PATH 1: Python Calculator
+    expression = extract_math_expression(question)
+
+    if expression is not None:
+
+        model = "python_calculator"
+        actual_model = model
+        fallback_used = False
+        verification_status = "Failed"
+
+        print("\nComplexity:", complexity)
+        print("Score:", score)
+        print("Selected pathway: Python Calculator")
+
+        try:
+
+            result = calculate_expression(expression)
+
+            answer = f"Calculation result: {result}"
+
+            is_valid, message = verify_response(answer)
+
+            print("\nVerification:", message)
+
+            if is_valid:
+                verification_status = "Passed"
+                print("Status: Python tool successful")
+
+        except Exception as error:
+
+            answer = f"Calculator error: {error}"
+            print("\nTool error:", error)
+
+        response_time = time.time() - start_time
+
+        log_request(
+            question,
+            complexity,
+            score,
+            model,
+            actual_model,
+            fallback_used,
+            response_time,
+            verification_status
+        )
+
+        print("\nResponse time:", round(response_time, 2), "seconds")
+
+        return answer
+
+    # PATH 2: Language Model Routing
     model, fallback_model, complexity, score = select_model(question)
 
     actual_model = model
